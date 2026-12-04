@@ -1,0 +1,811 @@
+{
+ "35003953": {
+  "AAN": "01144235",
+  "Acres": "65",
+  "Address": "Middletown Road",
+  "Community": "Middle Manchester",
+  "Sale date": "2023-12-19",
+  "Seller": "Gerard Isodore Delorey and Claire Delorey of Manchester",
+  "Sale price": "$244,000",
+  "Group?": "2026-02-02",
+  "2026 assessment": "$19,800",
+  "Assessment category": "Resource forest",
+  "Assessment issue?": "Y"
+ },
+ "35005883": {
+  "AAN": "01230018",
+  "Acres": "30",
+  "Address": "Old Welsh Road",
+  "Community": "Manassette Lake",
+  "Sale date": "2024-08-29",
+  "Seller": "Mona Diggins (New Glasgow) and Colleen Diggins (Bedford)",
+  "Sale price": "$75,000",
+  "2026 assessment": "$33,700",
+  "Assessment category": "Resource",
+  "Assessment issue?": "M"
+ },
+ "35015791": {
+  "AAN": "09337164",
+  "Acres": "9.3",
+  "Address": "Highway 344",
+  "Community": "Steep Creek",
+  "Sale date": "2023-03-14",
+  "Seller": "Lesa MacPherson Stirling (aka Lesa Macpherson),Boylston; Glen Stirling, Antigonish; Denise Stirling, Halifax; Janine Stirling, Dartmouth",
+  "Sale price": "$600,000",
+  "Group?": "2026-03-02",
+  "2026 assessment": "$4,400",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ },
+ "35015809": {
+  "AAN": "02986221",
+  "Acres": "180",
+  "Address": "Highway 344",
+  "Community": "Steep Creek",
+  "Sale date": "2023-03-14",
+  "Group?": "2026-03-02",
+  "2026 assessment": "$52,400",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ },
+ "35015817": {
+  "AAN": "02109999",
+  "Acres": "38",
+  "Address": "7271 Highway 344",
+  "Community": "Steep Creek",
+  "Sale date": "2022-06-23",
+  "Seller": "Florence Carol Brauer, New Glasgow",
+  "Sale price": "$215,000",
+  "2026 assessment": "$118,900",
+  "Assessment category": "112,500 commercial; 6,400 Resource Forest",
+  "Notes": "# company"
+ },
+ "35050541": {
+  "AAN": "09456473",
+  "Acres": "20.1",
+  "Address": "Middletown Road",
+  "Community": "West Lake",
+  "Sale date": "2023-06-13",
+  "Seller": "John Joseph Delorey, Susan Claire Delorey, 264 Linwood Road, Linwood",
+  "Sale price": "$40,000",
+  "2026 assessment": "$38,700",
+  "Assessment category": "Resource",
+  "Assessment issue?": "N"
+ },
+ "35078138": {
+  "AAN": "07109555",
+  "Acres": "2.3",
+  "Address": "7259 Highway 344",
+  "Community": "Steep Creek",
+  "Sale date": "2023-10-16",
+  "Seller": "Estate of Joyce Veronica Fraser by way of her representative, Samuel Henderson of Hamilton, ON",
+  "Sale price": "$80,000",
+  "2026 assessment": "$67,900",
+  "Assessment category": "Residential",
+  "Assessment issue?": "N",
+  "Notes": "Manufactured home"
+ },
+ "35237320": {
+  "AAN": "11031031",
+  "Acres": "0.4",
+  "Address": "Highway 344",
+  "Community": "Steep Creek",
+  "Sale date": "2023-03-14",
+  "Group?": "2026-03-02",
+  "2026 assessment": "$13,700",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ },
+ "35237676": {
+  "AAN": "11061389",
+  "Acres": "57",
+  "Address": "Middletown Road",
+  "Community": "Middle Manchester",
+  "Sale date": "2023-12-19",
+  "Group?": "2026-02-02",
+  "2026 assessment": "$21,400",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ },
+ "75006593": {
+  "AAN": "01824155",
+  "Acres": "2457.03",
+  "Address": "Unit 1 - 4092 Industrial Park Road",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Seller": "Nustar",
+  "Sale price": "$76,941",
+  "Group?": "PT",
+  "2026 assessment": "$32,421,700",
+  "Assessment category": "Mixed",
+  "Assessment issue?": "YES"
+ },
+ "75029025": {
+  "AAN": "00083801",
+  "Acres": "55",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-07-26",
+  "Group?": "2026-02-01",
+  "2026 assessment": "$10,300",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ },
+ "75029363": {
+  "AAN": "00701467",
+  "Acres": "1.18",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Seller": "Dow Chemical Canada ULC \u2014 Michael Burt was director of Dow",
+  "Sale price": "$418,827",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$8,000",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ },
+ "75029397": {
+  "AAN": "00701653",
+  "Acres": "40",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$23,400",
+  "Assessment category": "Resource"
+ },
+ "75029413": {
+  "AAN": "00701475",
+  "Acres": "1.6",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$16,600",
+  "Assessment category": "Resource"
+ },
+ "75029421": {
+  "AAN": "00701513",
+  "Acres": "0.3",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$8,000",
+  "Assessment category": "Resource"
+ },
+ "75029470": {
+  "AAN": "00701394",
+  "Acres": "0.4",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$8,000",
+  "Assessment category": "Resource"
+ },
+ "75029488": {
+  "AAN": "00701807",
+  "Acres": "18",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$19,700",
+  "Assessment category": "Resource"
+ },
+ "75029496": {
+  "AAN": "00701459",
+  "Acres": "8.45",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-05-31",
+  "Seller": "Martin George Latimer, Mary Sheila Latiner, 6 Brandy Wine Court, Port Hawkesbury",
+  "Sale price": "$156,150",
+  "Group?": "2026-04-01",
+  "2026 assessment": "$15,500",
+  "Assessment category": "Resource"
+ },
+ "75029504": {
+  "AAN": "00701777",
+  "Acres": "1",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75029546": {
+  "AAN": "00701491",
+  "Acres": "0.3",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$8,000",
+  "Assessment category": "Resource"
+ },
+ "75029561": {
+  "AAN": "00701793",
+  "Acres": "0.1",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-05-31",
+  "Group?": "2026-04-01",
+  "2026 assessment": "$4,000",
+  "Assessment category": "Resource"
+ },
+ "75029579": {
+  "AAN": "00701785",
+  "Acres": "6.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-01",
+  "2026 assessment": "$22,100",
+  "Assessment category": "Resource"
+ },
+ "75029587": {
+  "AAN": "00701432",
+  "Acres": "1.1",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Seller": "Dow Chemical Canada ULC \u2014 Michael Burt was director of Dow",
+  "Sale price": "$418,827",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75029595": {
+  "AAN": "00701505",
+  "Acres": "1.25",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$16,300",
+  "Assessment category": "Resource"
+ },
+ "75029603": {
+  "AAN": "00701637",
+  "Acres": "10",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-05-31",
+  "Group?": "2026-04-01",
+  "2026 assessment": "$6,400",
+  "Assessment category": "Resource"
+ },
+ "75029611": {
+  "AAN": "00701696",
+  "Acres": "4.53",
+  "Address": "2835 Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$8,000",
+  "Assessment category": "Resource"
+ },
+ "75029629": {
+  "AAN": "00701483",
+  "Acres": "33.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$21,800",
+  "Assessment category": "Resource"
+ },
+ "75029645": {
+  "AAN": "00701564",
+  "Address": "2828 Port Malcom Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-05-31",
+  "Group?": "2026-04-01",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75029652": {
+  "AAN": "00701548",
+  "Acres": "2.45",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75029678": {
+  "AAN": "00701742",
+  "Acres": "24.45",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$19,900",
+  "Assessment category": "Resource"
+ },
+ "75029686": {
+  "AAN": "00701424",
+  "Acres": "8.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$26,700",
+  "Assessment category": "Resource"
+ },
+ "75029694": {
+  "AAN": "00701645",
+  "Acres": "26.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$21,700",
+  "Assessment category": "17,000 residential; 4,700 resource"
+ },
+ "75029900": {
+  "AAN": "01273426",
+  "Acres": "1.8",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2022-08-10",
+  "Seller": "Thomas Joseph George Dorey, for estate of Late Violet Mary Dorey (died Dec. 30, 2011), himself, and Cynthia Marie Dorety",
+  "Sale price": "$40,000",
+  "Group?": "2026-04-02",
+  "2026 assessment": "$27,500",
+  "Assessment category": "Resource"
+ },
+ "75029918": {
+  "AAN": "10506956",
+  "Acres": "0.2",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2022-08-10",
+  "Group?": "2026-04-02",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75031039": {
+  "AAN": "02706822",
+  "Acres": "39.75",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-07-14",
+  "Seller": "Therese Coleen Kyle, Prince George, BC",
+  "Sale price": "$250,000",
+  "Group?": "2026-02-03",
+  "2026 assessment": "$23,500",
+  "Assessment category": "Resource"
+ },
+ "75031468": {
+  "AAN": "02895927",
+  "Acres": "8",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-02-24",
+  "Seller": "Cullen Gordon MacLeod of Bible Hill",
+  "Sale price": "$22,650",
+  "2026 assessment": "$2,400",
+  "Assessment category": "Resource"
+ },
+ "75031971": {
+  "AAN": "03000117",
+  "Acres": "36.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2025-02-20",
+  "Seller": "Peter and Darlene Gielen, Millville",
+  "Sale price": "$250,000",
+  "2026 assessment": "$22,800",
+  "Assessment category": "Resource"
+ },
+ "75033431": {
+  "AAN": "04960475",
+  "Acres": "26.2",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-10",
+  "Group?": "2026-03-01",
+  "2026 assessment": "$22,700",
+  "Assessment category": "Resource",
+  "Assessment issue?": "M"
+ },
+ "75033530": {
+  "AAN": "00701351",
+  "Acres": "31.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-02",
+  "2026 assessment": "$21,900",
+  "Assessment category": "Resource"
+ },
+ "75034686": {
+  "AAN": "00701521",
+  "Acres": "4",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Seller": "Dow Chemical Canada ULC \u2014 Michael Burt was director of Dow",
+  "Sale price": "$389,774",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$16,800",
+  "Assessment category": "Resource"
+ },
+ "75035725": {
+  "AAN": "?",
+  "Address": "4090 Industrial Park Road",
+  "Community": "Point Tupper",
+  "Sale date": "?",
+  "Assessment issue?": "?",
+  "Notes": "Lot surrounding Landrie Lake"
+ },
+ "75035816": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT",
+  "Assessment category": "Mixed"
+ },
+ "75053413": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT",
+  "Notes": "Water lot"
+ },
+ "75070094": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT",
+  "Notes": "Water lot"
+ },
+ "75071050": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT",
+  "Notes": "Partial water lot"
+ },
+ "75101048": {
+  "AAN": "10454980",
+  "Acres": "25",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$20,800",
+  "Assessment category": "Resource"
+ },
+ "75101519": {
+  "AAN": "10915171",
+  "Acres": "0.7",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-10",
+  "Group?": "2026-03-01",
+  "2026 assessment": "$22,700",
+  "Assessment category": "Resource",
+  "Assessment issue?": "M"
+ },
+ "75101725": {
+  "AAN": "04960467",
+  "Acres": "34",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-10",
+  "Seller": "Magra Properties and Consulting",
+  "Sale price": "$150,000",
+  "Group?": "2026-03-01",
+  "2026 assessment": "$24,700",
+  "Assessment category": "Resource",
+  "Assessment issue?": "M"
+ },
+ "75107201": {
+  "AAN": "00701688",
+  "Acres": "7.6",
+  "Address": "2028 Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-05-29",
+  "Seller": "Latimers",
+  "2026 assessment": "$18,100",
+  "Assessment category": "Residential",
+  "Notes": "# company"
+ },
+ "75107664": {
+  "AAN": "10609471",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75107730": {
+  "AAN": "00701602",
+  "Acres": "2",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$16,000",
+  "Assessment category": "Resource"
+ },
+ "75125419": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT"
+ },
+ "75125435": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT"
+ },
+ "75125450": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT"
+ },
+ "75125575": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT",
+  "Notes": "Partially water lot"
+ },
+ "75125583": {
+  "AAN": "01824155",
+  "Address": "4086 Industrial Park Road",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT"
+ },
+ "75193441": {
+  "AAN": "01824155",
+  "Community": "Point Tupper",
+  "Sale date": "2022-05-02",
+  "Group?": "PT",
+  "Notes": "Partially water lot"
+ },
+ "75205278": {
+  "AAN": "10365945",
+  "Acres": "10",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$18,300",
+  "Assessment category": "Resource"
+ },
+ "75205310": {
+  "AAN": "10469457",
+  "Acres": "52",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$24,500",
+  "Assessment category": "Resource"
+ },
+ "75207746": {
+  "AAN": "10442680",
+  "Acres": "22",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$68,900",
+  "Assessment category": "Resource"
+ },
+ "75207779": {
+  "AAN": "01274198",
+  "Acres": "0.2",
+  "Address": "2518 Port Malcom Road",
+  "Community": "Port Richmond",
+  "Sale date": "2022-08-10",
+  "Group?": "2026-04-02",
+  "2026 assessment": "$13,300",
+  "Assessment category": "Residential"
+ },
+ "75207787": {
+  "AAN": "10506948",
+  "Acres": "0.9",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2022-08-10",
+  "Group?": "2026-04-02",
+  "2026 assessment": "$12,000",
+  "Assessment category": "Resource"
+ },
+ "75207795": {
+  "AAN": "10461421",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$55,000",
+  "Assessment category": "Resource"
+ },
+ "75207811": {
+  "AAN": "10446023",
+  "Acres": "7.5",
+  "Address": "Highway 104",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-03",
+  "2026 assessment": "$1,000",
+  "Assessment category": "Resource"
+ },
+ "75207829": {
+  "AAN": "10446031",
+  "Acres": "5.5",
+  "Address": "Highway 104",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Seller": "Dow Chemical Canada ULC \u2014 Michael Burt was director of Dow",
+  "Sale price": "$174,537",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$700",
+  "Assessment category": "Resource"
+ },
+ "75207845": {
+  "AAN": "10446678",
+  "Acres": "5.25",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$57,200",
+  "Assessment category": "Resource"
+ },
+ "75207852": {
+  "AAN": "10446686",
+  "Acres": "8.75",
+  "Address": "Highway 104",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$1,200",
+  "Assessment category": "Resource"
+ },
+ "75207860": {
+  "AAN": "10446694",
+  "Acres": "4.25",
+  "Address": "Highway 104",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$600",
+  "Assessment category": "Resource"
+ },
+ "75207878": {
+  "AAN": "10446953",
+  "Acres": "19.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$73,900",
+  "Assessment category": "Resource"
+ },
+ "75207886": {
+  "AAN": "10446961",
+  "Acres": "6.5",
+  "Address": "Highway 104",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$900",
+  "Assessment category": "Resource"
+ },
+ "75208025": {
+  "AAN": "10454336",
+  "Acres": "1.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$41,300",
+  "Assessment category": "Resource"
+ },
+ "75208033": {
+  "AAN": "10454344",
+  "Acres": "3.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$500",
+  "Assessment category": "Resource"
+ },
+ "75208066": {
+  "AAN": "10461261",
+  "Address": "Highway 104",
+  "Community": "Port Richmond",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-09-04",
+  "2026 assessment": "$100",
+  "Assessment category": "Resource"
+ },
+ "75208074": {
+  "AAN": "10454999",
+  "Acres": "18",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Seller": "Dow Chemical Canada ULC \u2014 Michael Burt was director of Dow",
+  "Sale price": "$81,743",
+  "Group?": "2026-03-03",
+  "2026 assessment": "$68,200",
+  "Assessment category": "Resource"
+ },
+ "75208215": {
+  "AAN": "10488222",
+  "Acres": "8",
+  "Address": "Port Malcolm Road",
+  "Community": "Lower River Inhabitants",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-03-03",
+  "2026 assessment": "$17,800",
+  "Assessment category": "Resource"
+ },
+ "75214114": {
+  "AAN": "10659711",
+  "Acres": "0.1",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-01-31",
+  "Group?": "2026-03-03",
+  "2026 assessment": "$800",
+  "Assessment category": "Resource"
+ },
+ "75215947": {
+  "AAN": "10727243",
+  "Acres": "0.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2022-08-08",
+  "Seller": "Thomas Joseph George Dorey, for estate of Late Violet Mary Dorey (died Dec. 30, 2011), himself, and Cynthia Marie Dorety",
+  "2026 assessment": "$8,000",
+  "Assessment category": "Resource"
+ },
+ "75220533": {
+  "AAN": "10859077",
+  "Address": "Port Malcolm Road",
+  "Community": "Point Tupper",
+  "2026 assessment": "$1,400",
+  "Assessment category": "Resource",
+  "Notes": "Looks like median strip in Port Malcolm Road"
+ },
+ "75227256": {
+  "AAN": "11054382",
+  "Acres": "4.5",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Richmond",
+  "Sale date": "2023-07-14",
+  "Group?": "2026-02-03",
+  "2026 assessment": "$55,000",
+  "Assessment category": "Resource"
+ },
+ "75227223": {
+  "AAN": "11049273",
+  "Acres": "24",
+  "Address": "Port Malcolm Road",
+  "Community": "Port Malcolm",
+  "Sale date": "2023-07-26",
+  "Seller": "The heirs of Dana Adrewsk died Sept. 17, 2018. They live in Ontario, Alberta, and BC",
+  "Sale price": "$575,000",
+  "Group?": "2026-02-01",
+  "2026 assessment": "$29,100",
+  "Assessment category": "Resource",
+  "Assessment issue?": "Y"
+ }
+}
